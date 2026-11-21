@@ -1,7 +1,7 @@
 {
-  "version": "3.3.3",
-  "notes": "What's new in v3.3.3\n\nDesign captions by asking, and export them many times faster.\n\n• NEW: A captions chat that designs with you, plus custom layers\n• NEW: Kling 4.0, GPT-6.1 Terra and FLUX 3\n• Story Cutter handles longer edits\n• Faster caption exports and one Sync playback switch\n• Plus new looks, motion and bug fixes.\n\nClick \"Learn more\" for the full changelog.",
-  "publishedAt": "2026-10-27T00:00:00Z",
+  "version": "3.3.4",
+  "notes": "What's new in v3.3.4\n\nReference Hub, animated Titles, a caption timeline and new models.\n\n• NEW: Reference Hub for people, places, things and brand kits\n• NEW: Titles and a timeline in the Captions studio\n• NEW: Plan, Manual and Auto modes with a reasoning slider\n• NEW: GPT-6.2, Fable 5.2, Gemini 4 and Kling 4.0 Flash\n• Export nested clips without Media Encoder\n\nClick \"Learn more\" for the full changelog.",
+  "publishedAt": "2026-11-20T00:00:00Z",
   "downloadUrl": "https://chatvideopro.com/updates",
-  "zxpUrl": "https://github.com/Momentohm/chat-video-pro-updates/releases/download/v3.3.3/ChatVideoPro-v3.3.3.zxp"
+  "zxpUrl": "https://github.com/Momentohm/chat-video-pro-updates/releases/download/v3.3.4/ChatVideoPro-v3.3.4.zxp"
 }
