@@ -1,7 +1,7 @@
 {
-  "version": "3.3.4",
-  "notes": "What's new in v3.3.4\n\nReference Hub, animated Titles, a caption timeline and new models.\n\n• NEW: Reference Hub for people, places, things and brand kits\n• NEW: Titles and a timeline in the Captions studio\n• NEW: Plan, Manual and Auto modes with a reasoning slider\n• NEW: GPT-6.2, Fable 5.2, Gemini 4 and Kling 4.0 Flash\n• Export nested clips without Media Encoder\n\nClick \"Learn more\" for the full changelog.",
-  "publishedAt": "2026-11-20T00:00:00Z",
+  "version": "3.3.5",
+  "notes": "What's new in v3.3.5\n\nChat Video Pro now works inside After Effects.\n\n• Ask for titles, glows and 3D objects as real, editable layers\n• Toolkit: Ease, Moves, Presets, Controls and Glow\n• Depth Compositor and 3D Object Lab for your comp\n• Plus HappyWan, new guided tours and bug fixes.\n\nClick \"Learn more\" for the full changelog.",
+  "publishedAt": "2026-12-09T00:00:00Z",
   "downloadUrl": "https://chatvideopro.com/updates",
-  "zxpUrl": "https://github.com/Momentohm/chat-video-pro-updates/releases/download/v3.3.4/ChatVideoPro-v3.3.4.zxp"
+  "zxpUrl": "https://github.com/Momentohm/chat-video-pro-updates/releases/download/v3.3.5/ChatVideoPro-v3.3.5.zxp"
 }
