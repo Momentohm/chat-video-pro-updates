@@ -1,7 +1,7 @@
 {
-  "version": "3.3.5",
-  "notes": "What's new in v3.3.5\n\nChat Video Pro now works inside After Effects.\n\n• Ask for titles, glows and 3D objects as real, editable layers\n• Toolkit: Ease, Moves, Presets, Controls and Glow\n• Depth Compositor and 3D Object Lab for your comp\n• Plus HappyWan, new guided tours and bug fixes.\n\nClick \"Learn more\" for the full changelog.",
-  "publishedAt": "2026-12-09T00:00:00Z",
+  "version": "3.3.6",
+  "notes": "What's new in v3.3.6\n\n• Nano Banana 3: Google's new image model, up to 4K\n• Magi 2 video and GPT-6.3 Astra\n• 3D objects go straight into After Effects from chat and the Library\n• Relight Scene keeps your clip's length and frame rate\n• Plus calmer tooltips, Box Flash captions and bug fixes.\n\nClose Premiere and After Effects before you install.\nClick \"Learn more\" for the full changelog.",
+  "publishedAt": "2026-12-14T00:00:00Z",
   "downloadUrl": "https://chatvideopro.com/updates",
-  "zxpUrl": "https://github.com/Momentohm/chat-video-pro-updates/releases/download/v3.3.5/ChatVideoPro-v3.3.5.zxp"
+  "zxpUrl": "https://github.com/Momentohm/chat-video-pro-updates/releases/download/v3.3.6/ChatVideoPro-v3.3.6.zxp"
 }
