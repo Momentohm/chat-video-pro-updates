@@ -1,7 +1,7 @@
 {
-  "version": "3.3.6",
-  "notes": "What's new in v3.3.6\n\n• Nano Banana 3: Google's new image model, up to 4K\n• Magi 2 video and GPT-6.3 Astra\n• 3D objects go straight into After Effects from chat and the Library\n• Relight Scene keeps your clip's length and frame rate\n• Plus calmer tooltips, Box Flash captions and bug fixes.\n\nClose Premiere and After Effects before you install.\nClick \"Learn more\" for the full changelog.",
-  "publishedAt": "2026-12-14T00:00:00Z",
+  "version": "3.3.7",
+  "notes": "What's new in v3.3.7\n\n• Seedance 2.6 and 2.6 Flash: clips with sound, up to 30 seconds\n• Muse Image 2 and Muse Video 2 from Meta\n• Claude Opus 5.6 and Sonnet 5.6 replace 5.5\n• Flash VSR 2 upscales your clips from chat or Studio\n• Plus one Seedance menu, automatic sound and bug fixes.\n\nClose Premiere and After Effects before you install.\nClick \"Learn more\" for the full changelog.",
+  "publishedAt": "2026-12-23T00:00:00Z",
   "downloadUrl": "https://chatvideopro.com/updates",
-  "zxpUrl": "https://github.com/Momentohm/chat-video-pro-updates/releases/download/v3.3.6/ChatVideoPro-v3.3.6.zxp"
+  "zxpUrl": "https://github.com/Momentohm/chat-video-pro-updates/releases/download/v3.3.7/ChatVideoPro-v3.3.7.zxp"
 }
